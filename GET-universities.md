@@ -1,5 +1,3 @@
-# GET universities
-
 Returns the array of universities.
 
 
