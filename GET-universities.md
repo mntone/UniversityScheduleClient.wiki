@@ -22,7 +22,7 @@ http://kyuko.catchball.co/api/1/universities.json
 
 
 ## Example Request
-`curl http://kyuko.catchball.co/api/1/universities.json?api_key=testing123`
+`curl -i http://kyuko.catchball.co/api/1/universities.json?api_key=testing123`
 
 
 ## Example Result
