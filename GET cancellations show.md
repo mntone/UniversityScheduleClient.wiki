@@ -3,7 +3,7 @@ Returns cancellations information.
 
 ## Resource URL
 
-http://kyuko.catchball.co/api/1/kyuko/show.json
+http://kyuko.catchball.co/api/1/cancellations/show.json
 
 
 ## Resource Information
@@ -23,7 +23,7 @@ http://kyuko.catchball.co/api/1/kyuko/show.json
 
 
 ## Example Request
-`curl -i "http://kyuko.catchball.co/api/1/kyuko/show.json?api_key=testing123&hash=71FA64B8E0DABC863C90007116437783"`
+`curl -i "http://kyuko.catchball.co/api/1/cancellations/show.json?api_key=testing123&hash=71FA64B8E0DABC863C90007116437783"`
 
 
 ## Example Result
