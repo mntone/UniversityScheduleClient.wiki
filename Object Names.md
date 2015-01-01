@@ -5,4 +5,4 @@
 |-----------|---------------|--------|-----------|
 |local      |String         |required||
 |english    |String         |required||
-|locale     |String         |required|field "local" language|
+|locale     |String         |required|field "local" language (ISO 639-1)|
