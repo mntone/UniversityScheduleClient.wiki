@@ -3,7 +3,7 @@
 ## Field Guide
 |Field      |Type                             |R/O     |Description|
 |-----------|---------------------------------|--------|-----------|
-|id         |Integer                          |required||
+|id         |Integer (int)                    |required||
 |screen_name|String                           |required||
 |names      |[Names](Object-Names)            |required||
 |coordinates|[Coordinates](Object-Coordinates)|required||
