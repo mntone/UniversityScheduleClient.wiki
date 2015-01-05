@@ -5,6 +5,7 @@
     * [Object: Campus](Object-Campus)
     * [Object: Coordinates](Object-Coordinates)
     * [Object: Names](Object-Names)
+    * [Object: PeriodInfo](Object-PeriodInfo)
 * [GET cancellations](GET-cancellations)
     * [Object: ClassesResponse](Object-ClassesResponse)
 * [GET cancellations/show](GET-cancellations-show)
