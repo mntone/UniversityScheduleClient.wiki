@@ -1,13 +1,13 @@
 ## Field Guide
 |Field      |Type                   |R/O     |Description|
 |-----------|-----------------------|--------|-----------|
+|hash       |String                 |required||
 |date       |Date                   |required|ISO 8601 Date|
 |period     |[Period](Object-Period)|required||
 |subject    |String                 |required||
 |campus_name|String                 |optional||
-|department |String                 |required||
-|lecturer   |String                 |required||
-|grade      |String                 |required||
+|department |String                 |optional||
+|lecturer   |String                 |optional||
+|grade      |String                 |optional||
 |note       |String                 |optional||
 |source     |String                 |required||
-|hash       |String                 |required||
